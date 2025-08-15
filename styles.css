@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Montserrat;
+  color: #2e363e;
+}
+
+html,
+body {
+  height: 100%;
+  min-width: 100vw;
+  overflow-x: auto;
+}
+body {
+  display: grid;
+  place-items: center;
+  padding: 50px;
+  background-color: beige;
+}
+
+.cards {
+  margin-bottom: 200px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  place-items: center;
+  gap: 20px;
+}
+.cards-2 {
+  width: 780px;
+  margin: 0 auto 200px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.card {
+  display: grid;
+  width: 380px;
+  height: 582px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 2px 8px 16px 0px #c2c6d00f;
+}
+.subcard {
+  display: grid;
+  width: 380px;
+  height: 337px;
+  gap: 24px;
+  padding: 50px 44px;
+  border: 1px solid #f2f6fa;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.text {
+  display: grid;
+  gap: 12px;
+  width: 247px;
+  height: 95px;
+}
+.name {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 143%;
+}
+.ingredients {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+}
+.purchase {
+  width: 163px;
+  height: 118px;
+  display: grid;
+  gap: 14px;
+}
+.price {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 150%;
+  color: #434b53;
+}
+.order {
+  padding: 20px 40px;
+  border-radius: 8px;
+  background-color: #fed84c;
+  border: none;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 152%;
+}
+button:hover {
+  cursor: pointer;
+}
+
+.HomeWork {
+  place-items: center;
+}
+.paint * {
+  font-family: Raleway;
+  font-weight: 500;
+  line-height: 100%;
+  color: #2c2d35;
+}
+.paints {
+  margin-bottom: 200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto;
+  gap: 30px;
+}
+.paints-2 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.paint {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 350px;
+  height: 730px;
+  padding: 20px 20px 30px;
+  background-color: #e1ede6;
+}
+.p-author {
+  margin: 20px 0 10px;
+  font-size: 18px;
+  color: #86928b;
+}
+.p-name {
+  margin-bottom: 8px;
+  font-size: 30px;
+}
+.p-materials {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+.p-price {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #598d66;
+}
+.p-cart {
+  width: 310px;
+  height: 65px;
+  padding: 20px 60px;
+  font-size: 20px;
+  color: #598d66;
+  border: 1px solid #598d66;
+  background-color: transparent;
+}
